@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# environment variables – NEVER commit real secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Netlify build output
+.netlify/
